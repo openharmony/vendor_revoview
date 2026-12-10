@@ -529,6 +529,15 @@
           "features": []
         }
       ]
+    },
+    {
+      "subsystem": "distributeddatamgr",
+      "components": [
+        {
+          "component": "model_manager_service",
+          "features": []
+        }
+      ]
     }
   ]
 }
